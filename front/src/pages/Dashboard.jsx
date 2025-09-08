@@ -1,6 +1,6 @@
-import { AuthContext } from '../context/AuthContext.jsx';
-import React, { useContext, useState } from 'react';
-import { Link, Outlet } from 'react-router-dom';
+import { AuthContext } from "../context/AuthContext.jsx";
+import React, { useContext, useState } from "react";
+import { Link, Outlet } from "react-router-dom";
 
 const Dashboard = () => {
   const { token, logout } = useContext(AuthContext);
@@ -27,7 +27,7 @@ const Dashboard = () => {
       hover: "hover:bg-indigo-200 focus:bg-indigo-300",
     },
     emerald: {
-      bg: "from-emerald-100 to-emerald-200",
+      bg: "from-emerald-100 to-emerald-200 bg-red-50",
       text: "text-emerald-700",
       border: "border-emerald-300",
       hover: "hover:bg-emerald-200 focus:bg-emerald-300",
@@ -47,14 +47,22 @@ const Dashboard = () => {
   };
 
   return (
-    <div className={`p-4 min-h-screen bg-gradient-to-br ${colorClasses[color].bg}`}>
-      <h1 className={`text-center text-4xl font-extrabold mb-6 ${colorClasses[color].text}`}>
+    <div
+      className={`p-4 min-h-screen bg-gradient-to-br ${colorClasses[color].bg}`}
+    >
+      <h1
+        className={`text-center text-4xl font-extrabold mb-6 ${colorClasses[color].text}`}
+      >
         Dashboard
       </h1>
 
-      <div className={`flex w-full h-[85vh] shadow-lg rounded-xl overflow-hidden border ${colorClasses[color].border}`}>
+      <div
+        className={`flex w-full h-[85vh] shadow-lg rounded-xl overflow-hidden border ${colorClasses[color].border}`}
+      >
         {/* Sidebar */}
-        <div className={`w-1/5 bg-gradient-to-b ${colorClasses[color].bg} flex flex-col items-center py-6 gap-6 text-lg font-semibold ${colorClasses[color].text} border-r ${colorClasses[color].border}`}>
+        <div
+          className={`w-1/5 bg-gradient-to-b ${colorClasses[color].bg} flex flex-col items-center py-6 gap-6 text-lg font-semibold ${colorClasses[color].text} border-r ${colorClasses[color].border}`}
+        >
           <Link
             to={"/dashboard/program"}
             onClick={() => handleColorChange("pink")}
