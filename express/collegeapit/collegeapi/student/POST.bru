@@ -1,0 +1,34 @@
+meta {
+  name: POST
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{url}}/api/student
+  body: multipartForm
+  auth: inherit
+}
+
+body:json {
+  
+    {
+      "firstName": "Sita",
+      "lastName": "Shrestha",
+      "gender": "Female",
+      "program": ["6875ea3e5765196cfbee8f6b"],      
+      "semester": ["6875ef1f2a079944d635bcb9"]      
+      
+    }
+}
+
+body:multipart-form {
+  firstName: supreme
+  lastName: acharya
+  gender: male
+  email: jfklsfdajsdfsdj@gmail.com
+  password: sdafsadffdssdf
+  program: csit
+  semester: first
+  ~image: @file(C:\Users\ACER\Pictures\Screenshots\Screenshot 2025-06-19 112555.png)
+}

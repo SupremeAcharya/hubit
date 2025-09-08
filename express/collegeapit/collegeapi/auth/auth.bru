@@ -1,0 +1,18 @@
+meta {
+  name: auth
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{url}}/api/auth/login
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "email":"qwerty@gmail.com",
+    "password":"qwerty"
+  }
+}

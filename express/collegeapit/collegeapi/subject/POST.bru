@@ -1,0 +1,62 @@
+meta {
+  name: POST
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{url}}/subject
+  body: json
+  auth: inherit
+}
+
+body:json {
+  [
+    {
+      "subjectName": "Theory of Computation",
+      "semester": "6875ef1f2a079944d635bcb9",     // first
+      "program": "6875ea3e5765196cfbee8f6b"        // csit
+    },
+    {
+      "subjectName": "Mathematics I",
+      "semester": "6875ef1f2a079944d635bcb9",     // first
+      "program": "687745b9fcf663b1a5e74515"        // BCA
+    },
+    {
+      "subjectName": "Computer Fundamentals",
+      "semester": "6877463ffcf663b1a5e74525",     // second
+      "program": "687745b9fcf663b1a5e74516"        // BIT
+    },
+    {
+      "subjectName": "Object-Oriented Programming",
+      "semester": "6877463ffcf663b1a5e74526",     // third
+      "program": "687745b9fcf663b1a5e74517"        // BIM
+    },
+    {
+      "subjectName": "Data Structures and Algorithms",
+      "semester": "6877463ffcf663b1a5e74527",     // fourth
+      "program": "687745b9fcf663b1a5e74518"        // BSc Physics
+    },
+    {
+      "subjectName": "Database Management System",
+      "semester": "6877463ffcf663b1a5e74528",     // fifth
+      "program": "687745b9fcf663b1a5e74519"        // BBA
+    },
+    {
+      "subjectName": "Software Engineering",
+      "semester": "6877463ffcf663b1a5e74529",     // sixth
+      "program": "687745b9fcf663b1a5e7451a"        // BASW
+    },
+    {
+      "subjectName": "Artificial Intelligence",
+      "semester": "6877463ffcf663b1a5e7452a",     // seventh
+      "program": "687745b9fcf663b1a5e7451b"        // BEd English
+    },
+    {
+      "subjectName": "Final Year Project",
+      "semester": "6877463ffcf663b1a5e7452b",     // eighth
+      "program": "6875ea3e5765196cfbee8f6b"        // csit
+    }
+  ]
+  
+}

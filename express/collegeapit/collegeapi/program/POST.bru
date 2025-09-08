@@ -1,0 +1,20 @@
+meta {
+  name: POST
+  type: http
+  seq: 4
+}
+
+post {
+  url: {{url}}/api/program
+  body: json
+  auth: inherit
+}
+
+body:json {
+  
+    {
+     "programName": "CSIT"
+    }
+  
+  
+}
